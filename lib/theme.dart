@@ -36,7 +36,6 @@ ThemeData buildTheme() {
   final base = ThemeData(brightness: Brightness.dark, useMaterial3: true, colorSchemeSeed: AppColors.accent);
   const transitions = PageTransitionsTheme(builders: {
     TargetPlatform.android: ZoomPageTransitionsBuilder(),
-    TargetPlatform.iOS: CupertinoPageTransitionsBuilder(),
   });
   final text = GoogleFonts.plusJakartaSansTextTheme(base.textTheme).apply(bodyColor: Colors.white, displayColor: Colors.white);
   return base.copyWith(
